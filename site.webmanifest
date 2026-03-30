@@ -1,0 +1,9 @@
+{
+  "name": "RIMAN Japan Referral",
+  "short_name": "RIMAN JP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e8fbf8",
+  "theme_color": "#0ea5a4",
+  "lang": "ja-JP"
+}
